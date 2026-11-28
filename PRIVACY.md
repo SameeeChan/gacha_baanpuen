@@ -1,6 +1,7 @@
 # Privacy Policy — "บ้านเพื่อน" Bot (baanpeun_bot)
 
 **Last updated:** 28 November 2026
+**Public URL:** https://github.com/SameeeChan/gacha_baanpuen/blob/main/PRIVACY.md
 **Applies to:** the Discord application "บ้านเพื่อน" / `baanpeun_bot` and its companion chat-activity module ("RunChat"), including all slash commands (`/points`, `/coins`, `/gacha`, `/gachaconfig`, `/airdrop`, `/leaderboard`, `/bonus`, `/reset`, `/adminlog`, `/ratewho`, `/addpoints`, `/setrate`, `/setpointset`, `/textpoin`).
 
 > **ภาษาไทยอยู่ด้านล่าง** — [ไปที่ฉบับภาษาไทย](#ฉบับภาษาไทย)
@@ -11,7 +12,7 @@
 
 The bot is a private, community-run Discord bot operated by the owner of the Discord servers where it is installed (the "Operator"). It is not a public service and is not operated by Discord Inc.
 
-Contact: **&lt;your-contact-email&gt;** or open an issue on the repository where this policy is hosted.
+Contact: open an issue at **https://github.com/SameeeChan/gacha_baanpuen/issues** — that is the fastest way to reach the Operator.
 
 ## 2. Scope
 
@@ -104,13 +105,14 @@ We may update this policy when the bot's features change. The "Last updated" dat
 
 ## 14. Contact
 
-**&lt;your-contact-email&gt;** — or open an issue at **&lt;your-repository-url&gt;**.
+Open an issue at **https://github.com/SameeeChan/gacha_baanpuen/issues** — or reopen this policy at **https://github.com/SameeeChan/gacha_baanpuen/blob/main/PRIVACY.md**.
 
 ---
 
 ## ฉบับภาษาไทย
 
 **ปรับปรุงล่าสุด:** 28 พฤศจิกายน 2026
+**ลิงก์สาธารณะ:** https://github.com/SameeeChan/gacha_baanpuen/blob/main/PRIVACY.md
 
 ### 1. ขอบเขต
 นโยบายนี้ใช้กับบอท Discord ชื่อ "บ้านเพื่อน" (`baanpeun_bot`) และโมดูลให้คะแนนแชท ("RunChat") ซึ่งติดตั้งและดูแลโดยเจ้าของเซิร์ฟเวอร์ที่ติดตั้งบอท (ต่อไปนี้เรียกว่า "ผู้ดูแล") ไม่ใช่บริการของ Discord Inc.
@@ -162,4 +164,4 @@ We may update this policy when the bot's features change. The "Last updated" dat
 อาจปรับปรุงนโยบายนี้เมื่อฟีเจอร์เปลี่ยน โดยจะแก้ไขวันที่ "ปรับปรุงล่าสุด" และประกาศในเซิร์ฟเวอร์ที่ติดตั้งบอท
 
 ### 12. ติดต่อ
-**&lt;your-contact-email&gt;** หรือ **&lt;your-repository-url&gt;**
+เปิด issue ที่ **https://github.com/SameeeChan/gacha_baanpuen/issues** หรืออ่านนโยบายนี้อีกครั้งที่ **https://github.com/SameeeChan/gacha_baanpuen/blob/main/PRIVACY.md**
